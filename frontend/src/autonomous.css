@@ -1,0 +1,9 @@
+.auto-workspace { display: grid; gap: 1rem; }
+.auto-destinations { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem),1fr)); gap: .65rem; }
+.auto-destinations fieldset { min-width: 0; border: 1px solid var(--border); border-radius: .45rem; }
+.auto-dimensions { display: grid; gap: .35rem; }
+.auto-timeline { display: grid; gap: .5rem; max-height: 25rem; overflow: auto; list-style: none; padding: 0; }
+.auto-timeline li { display: flex; flex-wrap: wrap; align-items: baseline; gap: .5rem; padding: .5rem; border-bottom: 1px solid var(--border); }
+.auto-timeline small { flex-basis: 100%; color: var(--secondary); }
+.auto-timeline time { color: var(--accent); font-variant-numeric: tabular-nums; }
+.auto-workspace meter { width: 100%; }

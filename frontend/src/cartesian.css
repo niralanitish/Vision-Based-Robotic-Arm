@@ -1,0 +1,12 @@
+.cartesian-workspace { display: grid; gap: 1rem; margin-block: 1rem; }
+.cartesian-inputs, .calibration-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr)); gap: .6rem; }
+.cartesian-inputs label, .calibration-grid > * { min-width: 0; }
+.cartesian-inputs input, .cartesian-inputs select { width: 100%; }
+.cartesian-check { display: flex !important; align-items: center; gap: .45rem; }
+.cartesian-trajectory { padding: .65rem; border-radius: .5rem; border: 1px solid var(--border); }
+.calibration-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); }
+.calibration-image { width: 100%; border: 1px solid var(--border); border-radius: .5rem; background: var(--well); cursor: crosshair; }
+.calibration-reference { display: flex; flex-wrap: wrap; gap: .65rem; border: 1px solid var(--border); }
+.calibration-reference label { display: flex; align-items: center; gap: .3rem; }
+.calibration-matrix { overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+.calibration-button { border: 1px solid var(--border); border-radius: .4rem; padding: .35rem .55rem; background: var(--well); color: var(--text); }

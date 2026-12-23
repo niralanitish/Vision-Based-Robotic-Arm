@@ -1,0 +1,12 @@
+{
+  "joints": {
+    "base": { "label": "Base", "limits": [-85, 85] },
+    "shoulder": { "label": "Shoulder", "limits": [-28, 48] },
+    "elbow": { "label": "Elbow", "limits": [-63, 60] },
+    "wrist": { "label": "Wrist", "limits": [-80, 80] },
+    "gripper": { "label": "Gripper", "limits": [0, 37] }
+  },
+  "speed": { "default": 65, "min": 10, "max": 150 },
+  "taskLimits": { "steps": 100, "repeat": 100, "delayMs": 60000, "fileBytes": 256000, "saved": 40, "name": 80, "description": 500 },
+  "stepTypes": ["Move to pose", "Open gripper", "Close gripper", "Wait", "Home"]
+}

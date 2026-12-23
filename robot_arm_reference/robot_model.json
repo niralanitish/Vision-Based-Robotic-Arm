@@ -1,0 +1,17 @@
+{
+  "model": "yellow_robotic_arm.glb",
+  "status": "provisional visual and kinematic reference, not measured CAD",
+  "units": {"gltf": "meters", "specification": "millimeters", "angles": "degrees"},
+  "coordinate_system": {"gltf": "right-handed Y-up", "origin": "center of fixed base at ground level", "robotics_from_gltf": "(X,Y,Z) = (x,-z,y) with meters converted to mm"},
+  "dimensions_mm": {"base_diameter": 85, "base_yaw_pivot_height": 29, "shoulder_pivot_height": 41, "shoulder_to_elbow": 51, "elbow_to_wrist": 60, "wrist_plate_diameter": 54, "jaw_pivot_spacing": 16, "jaw_pivot_above_wrist": 13, "reference_image_overall_height_approx": 220, "exported_home_height_approx": 208.62},
+  "actuators": [
+    {"name": "base", "node": "Joint_Base_Yaw", "parent": "RobotRoot", "local_axis": [0,1,0], "local_translation_mm": [0,29,0], "exported_angle_deg": 0},
+    {"name": "shoulder", "node": "Joint_Shoulder_Pitch", "parent": "Joint_Base_Yaw", "local_axis": [1,0,0], "local_translation_mm": [0,12,0], "exported_angle_deg": 22},
+    {"name": "elbow", "node": "Joint_Elbow_Pitch", "parent": "Joint_Shoulder_Pitch", "local_axis": [1,0,0], "local_translation_mm": [0,51,0], "exported_angle_deg": -32},
+    {"name": "wrist", "node": "Joint_Wrist_Roll", "parent": "Joint_Elbow_Pitch", "local_axis": [0,1,0], "local_translation_mm": [0,60,0], "exported_angle_deg": 0},
+    {"name": "gripper", "nodes": ["Joint_Gripper_Left", "Joint_Gripper_Right"], "parent": "Joint_Wrist_Roll", "local_axis": [0,0,1], "local_translations_mm": [[-8,13,0],[8,13,0]], "exported_angles_deg": [12,-12], "coupling": "left +a, right -a; one actuator"}
+  ],
+  "tcp": {"node": "TCP_Grasp_Reference", "parent": "Joint_Wrist_Roll", "local_translation_mm": [0,49,3], "approach_axis_local": [0,1,0], "note": "fixed provisional grasp center; not a measured contact point"},
+  "joint_limits": "Reuse existing provisional controller limits only after confirming compatible conventions. No new physical joint limits or servo PWM calibration are supplied.",
+  "limitations": ["No verified mechanical drawings", "Wrist roll axis inferred from circular platform", "No contact physics, collision-safe limits, payload simulation, or real servo mapping", "Mesh is not a fabrication-ready CAD model"]
+}

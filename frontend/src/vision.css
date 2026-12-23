@@ -1,0 +1,32 @@
+.vision-workspace, .vision-job { display: grid; gap: 1rem; min-width: 0; }
+.vision-layout { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); align-items: start; gap: 1rem; }
+.vision-layout > * { min-width: 0; }
+.vision-workspace .panel { padding-bottom: .85rem; }
+.vision-workspace .panel > :not(.panel-header, .reading-list, .vision-preview) { margin-inline: .95rem; }
+.vision-workspace .panel > .simulation-note { margin-block: .6rem; }
+.vision-workspace .panel > .vision-preview { max-width: calc(100% - 1.9rem); }
+.vision-actions { display: flex; flex-wrap: wrap; align-items: end; gap: .65rem; margin: .6rem 0; }
+.vision-actions label, .vision-fields label { display: flex; align-items: center; gap: .4rem; flex-wrap: wrap; }
+.vision-actions input[type=file] { max-width: 100%; }
+.vision-actions input[type=number], .vision-fields input[type=number] { width: 5rem; }
+.vision-workspace .button, .panel-footer .button {
+  border: 1px solid var(--border); border-radius: 7px; padding: .45rem .7rem;
+  background: var(--well); color: var(--text);
+}
+.vision-workspace .button:not(:disabled):hover, .panel-footer .button:not(:disabled):hover { border-color: var(--accent); }
+.vision-workspace .button:disabled, .panel-footer .button:disabled { opacity: .55; }
+.vision-workspace input[type=number], .vision-workspace input[type=file] {
+  border: 1px solid var(--border); border-radius: 6px; padding: .35rem; background: var(--well); color: var(--text);
+}
+.vision-actions button[aria-pressed=true] { outline: 2px solid var(--accent); outline-offset: 2px; }
+.vision-fields { display: grid; gap: .75rem; margin-top: .5rem; }
+.vision-fields fieldset { display: flex; flex-wrap: wrap; gap: .5rem; min-width: 0; }
+.vision-preview { position: relative; display: grid; place-items: center; width: fit-content; max-width: 100%; margin-inline: auto; overflow: hidden; border-radius: .5rem; background: #111820; }
+.vision-preview img { display: block; max-width: 100%; max-height: 65vh; width: auto; height: auto; }
+.vision-preview svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.vision-empty { display: grid; place-items: center; min-height: 12rem; border-radius: .5rem; border: 1px dashed currentColor; opacity: .65; }
+.vision-table { max-width: 100%; overflow-x: auto; margin-block: .65rem; }
+.vision-table table { width: 100%; border-collapse: collapse; font-size: .86rem; text-align: left; }
+.vision-table th, .vision-table td { padding: .6rem; border-bottom: 1px solid var(--line, #697581); white-space: nowrap; }
+.vision-job progress { width: 100%; }
+@media (max-width: 850px) { .vision-layout { grid-template-columns: minmax(0, 1fr); } }

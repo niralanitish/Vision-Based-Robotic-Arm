@@ -1,0 +1,239 @@
+{
+  "version": 1,
+  "maxActions": 5,
+  "maxInstruction": 600,
+  "cartesianCoordinateLimit": 1000,
+  "conveyorSpeed": {
+    "min": 5,
+    "max": 85,
+    "default": 30
+  },
+  "actions": {
+    "MOVE_JOINT": {
+      "summary": "Move joint",
+      "confirmation": true,
+      "parameters": {
+        "joint": "joint",
+        "angle": "number"
+      },
+      "optional": []
+    },
+    "MOVE_POSE": {
+      "summary": "Move to pose",
+      "confirmation": true,
+      "parameters": {
+        "pose": "pose"
+      },
+      "optional": []
+    },
+    "OPEN_GRIPPER": {
+      "summary": "Open gripper",
+      "confirmation": true,
+      "parameters": {},
+      "optional": []
+    },
+    "CLOSE_GRIPPER": {
+      "summary": "Close gripper",
+      "confirmation": true,
+      "parameters": {},
+      "optional": []
+    },
+    "HOME": {
+      "summary": "Move to configured Home",
+      "confirmation": true,
+      "parameters": {},
+      "optional": []
+    },
+    "SET_ROBOT_SPEED": {
+      "summary": "Set arm speed",
+      "confirmation": true,
+      "parameters": {
+        "speed": "number"
+      },
+      "optional": []
+    },
+    "START_CONVEYOR": {
+      "summary": "Start conveyor",
+      "confirmation": true,
+      "parameters": {},
+      "optional": []
+    },
+    "STOP_CONVEYOR": {
+      "summary": "Stop conveyor",
+      "confirmation": true,
+      "parameters": {},
+      "optional": []
+    },
+    "PAUSE_CONVEYOR": {
+      "summary": "Pause conveyor",
+      "confirmation": true,
+      "parameters": {},
+      "optional": []
+    },
+    "RESUME_CONVEYOR": {
+      "summary": "Resume conveyor",
+      "confirmation": true,
+      "parameters": {},
+      "optional": []
+    },
+    "SET_CONVEYOR_SPEED": {
+      "summary": "Set conveyor speed",
+      "confirmation": true,
+      "parameters": {
+        "speed": "number"
+      },
+      "optional": []
+    },
+    "FIND_TASK": {
+      "summary": "Find saved tasks",
+      "confirmation": false,
+      "parameters": {
+        "query": "text"
+      },
+      "optional": [
+        "query"
+      ]
+    },
+    "EXECUTE_TASK": {
+      "summary": "Execute saved task",
+      "confirmation": true,
+      "parameters": {
+        "taskId": "identifier",
+        "cycles": "integer"
+      },
+      "optional": [
+        "cycles"
+      ]
+    },
+    "REPEAT_PREVIOUS_TASK": {
+      "summary": "Repeat previous task",
+      "confirmation": true,
+      "parameters": {
+        "cycles": "integer"
+      },
+      "optional": [
+        "cycles"
+      ]
+    },
+    "PAUSE_TASK": {
+      "summary": "Pause active task",
+      "confirmation": true,
+      "parameters": {},
+      "optional": []
+    },
+    "RESUME_TASK": {
+      "summary": "Resume paused task",
+      "confirmation": true,
+      "parameters": {},
+      "optional": []
+    },
+    "STOP_TASK": {
+      "summary": "Stop active task",
+      "confirmation": true,
+      "parameters": {},
+      "optional": []
+    },
+    "GET_ROBOT_STATUS": {
+      "summary": "Read robot status",
+      "confirmation": false,
+      "parameters": {},
+      "optional": []
+    },
+    "GET_CONVEYOR_STATUS": {
+      "summary": "Read conveyor status",
+      "confirmation": false,
+      "parameters": {},
+      "optional": []
+    },
+    "GET_SENSOR_STATUS": {
+      "summary": "Read simulated sensor status",
+      "confirmation": false,
+      "parameters": {},
+      "optional": []
+    },
+    "MOVE_CARTESIAN": {
+      "summary": "Position simulated TCP",
+      "confirmation": true,
+      "parameters": { "x": "number", "y": "number", "z": "number" },
+      "optional": []
+    },
+    "SOLVE_CARTESIAN": {
+      "summary": "Check simulated Cartesian target",
+      "confirmation": false,
+      "parameters": { "x": "number", "y": "number", "z": "number" },
+      "optional": []
+    },
+    "GET_CARTESIAN_STATUS": {
+      "summary": "Read Cartesian status",
+      "confirmation": false,
+      "parameters": {},
+      "optional": []
+    },
+    "PREVIEW_STATION": {
+      "summary": "Preview virtual station positioning",
+      "confirmation": false,
+      "parameters": {},
+      "optional": []
+    },
+    "START_AUTONOMOUS": {
+      "summary": "Start bounded virtual sorting",
+      "confirmation": true,
+      "parameters": { "mode": "text", "cycles": "integer", "destination": "text" },
+      "optional": ["mode", "destination"]
+    },
+    "PAUSE_AUTONOMOUS": {
+      "summary": "Pause autonomous simulation",
+      "confirmation": true, "parameters": {}, "optional": []
+    },
+    "RESUME_AUTONOMOUS": {
+      "summary": "Resume autonomous simulation",
+      "confirmation": true, "parameters": {}, "optional": []
+    },
+    "GET_AUTONOMOUS_STATUS": {
+      "summary": "Read autonomous status and counts",
+      "confirmation": false, "parameters": {}, "optional": []
+    },
+    "GET_CAMERA_STATUS": {
+      "summary": "Read physical camera status",
+      "confirmation": false,
+      "parameters": {},
+      "optional": []
+    },
+    "GET_VISION_OBSERVATIONS": {
+      "summary": "Read current physical camera observations",
+      "confirmation": false,
+      "parameters": { "query": "text" },
+      "optional": ["query"]
+    },
+    "GET_TASK_STATUS": {
+      "summary": "Read task status",
+      "confirmation": false,
+      "parameters": {},
+      "optional": []
+    },
+    "GET_EXECUTION_HISTORY": {
+      "summary": "Read execution history",
+      "confirmation": false,
+      "parameters": {},
+      "optional": []
+    },
+    "GLOBAL_SIMULATION_STOP": {
+      "summary": "Global Simulation Stop",
+      "confirmation": true,
+      "parameters": {},
+      "optional": []
+    },
+    "UNSUPPORTED_COMMAND": {
+      "summary": "Capability unavailable",
+      "confirmation": false,
+      "parameters": {},
+      "optional": []
+    },
+    "CLARIFICATION_REQUIRED": {
+      "summary": "Clarification required",
+      "confirmation": false,
+      "parameters": {},
+      "optional": []
+    }
+  }
+}
